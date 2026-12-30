@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohan S — Medical AI, Deep Learning &amp; Edge IoT Portfolio</title>
+  <meta name="description" content="Portfolio of Mohan S — building explainable healthcare AI systems, medical imaging GANs, and real-time Edge IoT cardiac monitoring." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Mohan<span class="accent">.S</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Tech Stack</a>
+        <a href="#contact">Connect</a>
+      </nav>
+      <a href="https://github.com/MohanSathiamoorthy007" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+        GitHub ↗
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="badge-pill">
+        <span class="pulse"></span>
+        <span>Open to Research &amp; Engineering Collaborations</span>
+      </div>
+      <h1>
+        Building <span class="gradient-text">Healthcare AI</span> from
+        Research Models to <span class="gradient-text">Edge Hardware</span>
+      </h1>
+      <p class="hero-sub">
+        Hi, I'm <strong>Mohan S</strong>. I design deep learning systems for medical image integrity,
+        personalised biomedical signal modeling, and real-time IoT cardiac monitoring.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="https://github.com/MohanSathiamoorthy007" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          Visit GitHub Profile ↗
+        </a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-card">
+          <div class="metric-val" data-count="0.930" data-decimals="3">0.930</div>
+          <div class="metric-label">Personalised AF Prediction AUC</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val" data-count="0.9876" data-decimals="4">0.9876</div>
+          <div class="metric-label">WA-GAN Tamper Detection AUC</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val" data-count="26" data-decimals="0" data-suffix=" min">26 min</div>
+          <div class="metric-label">Real-Time Early AF Alert Lead</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val" data-count="41.92" data-decimals="2" data-suffix=" dB">41.92 dB</div>
+          <div class="metric-label">Image Recovery PSNR</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2>Focused on reliable, explainable &amp; deployable AI</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Biomedical Signal Processing</h3>
+          <p>
+            Designing personalised heart-rate variability (HRV) pipelines for early cardiac event
+            prediction on PhysioNet datasets (LTAF / MIT-BIH), avoiding data leakage across patients.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>Medical Imaging &amp; GANs</h3>
+          <p>
+            Building wavelet-guided attention GANs that detect tampered regions in medical scans,
+            reconstruct clean images, and quantify uncertainty using Monte Carlo Dropout.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>Hardware-to-Cloud IoT</h3>
+          <p>
+            Deploying models beyond notebooks — from AD8232 ECG sensors and Arduino Uno acquisition
+            to Raspberry Pi monitoring bridges and live ThingSpeak IoT dashboards.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <span class="eyebrow">FEATURED WORK</span>
+        <h2>Selected Research &amp; Engineering Projects</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+          <button class="tab active" data-filter="all" type="button">All</button>
+          <button class="tab" data-filter="signal" type="button">Signal &amp; IoT</button>
+          <button class="tab" data-filter="imaging" type="button">Medical Imaging</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="signal">
+          <div class="project-top">
+            <span class="project-tag">Biomedical AI • Edge IoT</span>
+            <span class="project-lang">Python • C++ • Arduino</span>
+          </div>
+          <h3>Personalised AF Prediction System</h3>
+          <p class="project-desc">
+            Real-time Atrial Fibrillation prediction system using personalised HRV modelling on the
+            LTAF database, deployed end-to-end on Arduino Uno + AD8232 ECG sensor with a live
+            ThingSpeak IoT cloud dashboard and Raspberry Pi monitor.
+          </p>
+          <div class="results-grid">
+            <div><span class="res-num">0.930</span><span class="res-lbl">Personalised AUC (+0.273)</span></div>
+            <div><span class="res-num">0.657</span><span class="res-lbl">Population LOPO-CV</span></div>
+            <div><span class="res-num">19 / 21</span><span class="res-lbl">Patients AUC ≥ 0.80</span></div>
+            <div><span class="res-num">46</span><span class="res-lbl">Ablation Variants</span></div>
+          </div>
+          <ul class="highlights">
+            <li>Discovered 2 pre-AF cardiac phenotypes via Kendall τ correlation.</li>
+            <li>Quantified ~0.25 AUC data leakage in published literature.</li>
+            <li>Proposed 3 novel rhythm features: Regularity Index, RR Monotonicity &amp; Variance Stability Ratio.</li>
+          </ul>
+          <div class="project-footer">
+            <div class="chips">
+              <span>WFDB</span><span>scikit-learn</span><span>SciPy</span><span>AD8232</span><span>ThingSpeak</span>
+            </div>
+            <a href="https://github.com/MohanSathiamoorthy007/AF_Prediction" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+              View Repo ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="imaging">
+          <div class="project-top">
+            <span class="project-tag tag-purple">Deep Learning • GANs</span>
+            <span class="project-lang">Python • PyTorch</span>
+          </div>
+          <h3>Wavelet-Guided Attention GAN (WA-GAN)</h3>
+          <p class="project-desc">
+            A GAN-based medical image tamper detection and recovery system for chest X-rays
+            (with CT-GAN DICOM validation) that localizes manipulated regions, restores the
+            original scan, and produces Bayesian uncertainty maps via Monte Carlo Dropout.
+          </p>
+          <div class="results-grid">
+            <div><span class="res-num">0.9876</span><span class="res-lbl">Detection AUC</span></div>
+            <div><span class="res-num">0.8733</span><span class="res-lbl">F1 Score</span></div>
+            <div><span class="res-num">0.8001</span><span class="res-lbl">IoU</span></div>
+            <div><span class="res-num">0.9842</span><span class="res-lbl">Recovery SSIM</span></div>
+          </div>
+          <ul class="highlights">
+            <li>Combines Wavelet Attention Module (WAM), Attention U-Net &amp; PatchGAN discriminator.</li>
+            <li>Trained with 5 coordinated loss functions and anatomy-aware tamper simulation.</li>
+            <li>Provides pixel-level uncertainty maps for trustworthy clinical inspection.</li>
+          </ul>
+          <div class="project-footer">
+            <div class="chips">
+              <span>PyTorch</span><span>OpenCV</span><span>PyWavelets</span><span>scikit-image</span><span>TensorBoard</span>
+            </div>
+            <a href="https://github.com/MohanSathiamoorthy007/Wa---GAN-based-Medical-Image-Tamper-Detection" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+              View Repo ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <span class="eyebrow">TECH STACK</span>
+        <h2>Tools &amp; Frameworks</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>AI &amp; Computer Vision</h4>
+          <div class="chips chips-lg">
+            <span>PyTorch</span>
+            <span>Torchvision</span>
+            <span>OpenCV</span>
+            <span>scikit-learn</span>
+            <span>scikit-image</span>
+            <span>PyWavelets</span>
+            <span>TensorBoard</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Biomedical &amp; Scientific Python</h4>
+          <div class="chips chips-lg">
+            <span>Python</span>
+            <span>NumPy</span>
+            <span>SciPy</span>
+            <span>WFDB (PhysioNet)</span>
+            <span>antropy</span>
+            <span>imbalanced-learn</span>
+            <span>Matplotlib</span>
+            <span>joblib</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Edge Hardware &amp; IoT</h4>
+          <div class="chips chips-lg">
+            <span>Arduino Uno</span>
+            <span>AD8232 ECG Sensor</span>
+            <span>Raspberry Pi</span>
+            <span>ThingSpeak IoT</span>
+            <span>C / C++</span>
+            <span>Shell / Bash</span>
+            <span>Git &amp; GitHub</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="cta-box">
+        <span class="eyebrow">CONNECT</span>
+        <h2>Interested in collaborating?</h2>
+        <p>
+          Explore my repositories on GitHub, open an issue to discuss research ideas,
+          or star a project if you find it helpful.
+        </p>
+        <div class="hero-actions">
+          <a href="https://github.com/MohanSathiamoorthy007" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Open GitHub Profile ↗
+          </a>
+          <a href="https://github.com/MohanSathiamoorthy007?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            Browse All Repositories
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> Mohan S · Hosted on GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
